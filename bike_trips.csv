@@ -1,0 +1,451 @@
+trip_id,start_date,start_hour,day_type,district,station,member_type,duration_min,distance_km,fare
+T0116,2026-03-02,9,Weekday,Campus,Library Square,Casual,23.7,2.29,6.34
+T0258,2026-03-02,16,Weekday,Downtown,City Hall,Member,13.0,1.69,3.56
+T0086,2026-03-02,17,Weekday,Riverside,Harbor Gate,Member,15.2,2.41,3.82
+T0414,2026-03-02,22,Weekday,Riverside,Bridge South,Member,19.4,1.94,4.33
+T0289,2026-03-03,8,Weekday,Downtown,City Hall,Member,,,
+T0101,2026-03-03,13,Weekday,Downtown,Central Plaza,Member,20.3,2.8,4.44
+T0179,2026-03-03,15,Weekday,Downtown,Central Plaza,Member,22.2,3.49,4.66
+T0323,2026-03-03,17,Weekday,Riverside,Harbor Gate,Member,28.9,2.68,5.47
+T0292,2026-03-04,7,Weekday,Riverside,Riverside Park,Member,17.4,2.73,4.09
+T0123,2026-03-04,8,Weekday,Downtown,Metro East,Member,12.2,1.5,3.46
+T0355,2026-03-04,9,Weekday,Downtown,City Hall,Casual,10.8,1.06,4.8
+T0418,2026-03-04,9,Weekday,Campus,University Gate,Member,12.6,1.94,3.51
+T0306,2026-03-04,11,Weekday,Downtown,Metro East,Casual,23.7,2.66,6.34
+T0058,2026-03-04,12,Weekday,Riverside,Bridge South,Casual,33.5,3.28,7.52
+T0020,2026-03-04,15,Weekday,Campus,Tech Park,Member,17.3,2.15,4.08
+T0014,2026-03-04,16,Weekday,Suburb,Lakeside,Casual,41.7,5.17,8.5
+T0322,2026-03-04,18,Weekday,Suburb,Greenfield,Casual,39.4,3.74,8.23
+T0197,2026-03-05,13,Weekday,Riverside,Riverside Park,Casual,26.1,3.15,6.63
+T0025,2026-03-05,15,Weekday,Downtown,Metro East,Casual,3.0,0.42,3.86
+T0202,2026-03-05,15,Weekday,Riverside,Riverside Park,Casual,25.3,2.3,6.54
+T0281,2026-03-05,18,Weekday,Downtown,City Hall,Member,10.8,1.71,3.3
+T0244,2026-03-05,22,Weekday,Downtown,Central Plaza,Member,24.5,2.94,4.94
+T0375,2026-03-06,12,Weekday,Campus,University Gate,Casual,33.3,3.82,7.5
+T0083,2026-03-06,13,Weekday,Riverside,Riverside Park,Casual,36.8,4.83,7.92
+T0433,2026-03-06,19,Weekday,Downtown,Central Plaza,Member,7.5,0.79,2.9
+T0053,2026-03-07,9,Weekend,Downtown,Central Plaza,Casual,22.3,3.03,6.18
+T0222,2026-03-07,9,Weekend,Riverside,Bridge South,Member,25.2,2.98,5.02
+T0037,2026-03-07,10,Weekend,Riverside,Bridge South,Member,32.0,4.83,5.84
+T0140,2026-03-07,10,Weekend,Riverside,Riverside Park,Member,19.9,2.49,4.39
+T0118,2026-03-07,16,Weekend,Campus,Library Square,Member,32.7,3.22,5.92
+T0169,2026-03-07,17,Weekend,Downtown,City Hall,Casual,14.2,1.4,5.2
+T0104,2026-03-07,18,Weekend,Campus,Tech Park,Member,16.1,1.99,3.93
+T0092,2026-03-07,21,Weekend,Downtown,Metro East,Casual,21.7,2.5,6.1
+T0061,2026-03-08,11,Weekend,Campus,Tech Park,Casual,23.4,2.14,6.31
+T0443,2026-03-08,16,Weekend,Riverside,Harbor Gate,Casual,43.8,6.57,8.76
+T0403,2026-03-08,19,Weekend,Downtown,Central Plaza,Member,8.9,1.32,3.07
+T0236,2026-03-09,8,Weekday,Riverside,Riverside Park,Member,11.8,1.25,3.42
+T0102,2026-03-09,9,Weekday,Riverside,Bridge South,Casual,37.8,4.41,8.04
+T0237,2026-03-09,10,Weekday,Suburb,Greenfield,Casual,21.3,2.1,6.06
+T0146,2026-03-09,12,Weekday,Campus,Library Square,Casual,37.4,3.66,7.99
+T0437,2026-03-09,12,Weekday,Riverside,Bridge South,Member,14.5,2.22,3.74
+T0250,2026-03-09,18,Weekday,Suburb,Lakeside,Member,25.9,4.12,5.11
+T0007,2026-03-10,9,Weekday,Suburb,Greenfield,Casual,36.5,3.68,7.88
+T0221,2026-03-10,16,Weekday,Riverside,Bridge South,Member,30.1,4.33,5.61
+T0265,2026-03-10,16,Weekday,Riverside,Bridge South,Casual,33.8,5.01,7.56
+T0001,2026-03-10,17,Weekday,Campus,Library Square,Member,19.8,3.12,4.38
+T0130,2026-03-10,17,Weekday,Riverside,Riverside Park,Member,20.7,2.67,4.48
+T0082,2026-03-10,19,Weekday,Downtown,City Hall,Casual,16.4,1.78,5.47
+T0385,2026-03-10,19,Weekday,Campus,Library Square,Casual,14.3,1.45,5.22
+T0353,2026-03-11,8,Weekday,Downtown,Metro East,Member,20.6,2.74,4.47
+T0382,2026-03-11,8,Weekday,Downtown,Metro East,Member,3.8,0.42,2.46
+T0283,2026-03-11,10,Weekday,Campus,Library Square,Casual,36.3,3.35,7.86
+T0408,2026-03-11,13,Weekday,Campus,Library Square,Casual,36.1,4.78,7.83
+T0438,2026-03-11,17,Weekday,Riverside,Riverside Park,Member,30.2,3.46,5.62
+T0243,2026-03-12,16,Weekday,Downtown,Metro East,Member,22.6,3.27,4.71
+T0068,2026-03-12,17,Weekday,Campus,Tech Park,Member,16.7,1.77,4.0
+T0217,2026-03-12,17,Weekday,Suburb,Greenfield,Member,19.8,2.1,4.38
+T0039,2026-03-13,9,Weekday,Campus,Tech Park,Member,32.0,3.84,5.84
+T0448,2026-03-14,7,Weekend,Suburb,Lakeside,Casual,48.3,5.44,9.3
+T0051,2026-03-14,9,Weekend,Suburb,Greenfield,Casual,47.9,6.9,9.25
+T0313,2026-03-14,10,Weekend,Downtown,Metro East,Member,6.3,0.7,2.76
+T0349,2026-03-14,14,Weekend,Suburb,Greenfield,Member,29.9,4.27,5.59
+T0342,2026-03-14,20,Weekend,Suburb,Lakeside,Member,29.5,4.47,5.54
+T0088,2026-03-15,7,Weekend,Campus,Tech Park,Casual,28.2,4.51,6.88
+T0210,2026-03-15,9,Weekend,Riverside,Bridge South,Member,28.2,4.29,5.38
+T0307,2026-03-15,12,Weekend,Riverside,Harbor Gate,Member,31.1,4.61,5.73
+T0084,2026-03-15,13,Weekend,Riverside,Harbor Gate,Member,16.8,2.2,4.02
+T0148,2026-03-15,13,Weekend,Downtown,City Hall,Member,15.3,2.43,3.84
+T0105,2026-03-16,7,Weekday,Suburb,Lakeside,Casual,34.4,5.12,7.63
+T0143,2026-03-16,8,Weekday,Downtown,Central Plaza,Casual,36.8,3.84,7.92
+T0191,2026-03-16,17,Weekday,Downtown,Central Plaza,Member,4.2,0.66,2.5
+T0255,2026-03-17,7,Weekday,Downtown,City Hall,Member,19.6,2.44,4.35
+T0440,2026-03-17,8,Weekday,Riverside,Harbor Gate,Member,25.2,3.49,5.02
+T0196,2026-03-17,12,Weekday,Campus,Tech Park,Member,24.7,3.36,4.96
+T0267,2026-03-17,16,Weekday,Downtown,City Hall,Member,13.5,2.06,3.62
+T0359,2026-03-18,6,Weekday,Riverside,Riverside Park,Member,30.1,3.66,5.61
+T0111,2026-03-18,8,Weekday,Downtown,Central Plaza,Member,17.3,1.72,4.08
+T0172,2026-03-18,8,Weekday,Downtown,Central Plaza,Casual,11.5,1.17,4.88
+T0042,2026-03-19,9,Weekday,Suburb,Greenfield,Casual,34.2,3.17,7.6
+T0127,2026-03-19,15,Weekday,Downtown,Central Plaza,Casual,26.5,3.56,6.68
+T0341,2026-03-19,19,Weekday,Riverside,Riverside Park,Member,25.8,3.34,5.1
+T0335,2026-03-19,20,Weekday,Riverside,Bridge South,Member,16.9,2.07,4.03
+T0044,2026-03-20,7,Weekday,Riverside,Bridge South,Member,20.1,2.05,4.41
+T0216,2026-03-20,7,Weekday,Riverside,Harbor Gate,Casual,19.0,1.72,5.78
+T0181,2026-03-20,8,Weekday,Downtown,City Hall,Member,6.6,0.83,2.79
+T0305,2026-03-20,9,Weekday,Campus,University Gate,Casual,25.9,2.73,6.61
+T0253,2026-03-20,14,Weekday,Downtown,City Hall,Member,3.0,0.3,2.36
+T0367,2026-03-20,19,Weekday,Downtown,Central Plaza,Member,8.9,1.01,3.07
+T0424,2026-03-21,10,Weekend,Suburb,Lakeside,Casual,49.1,6.67,9.39
+T0381,2026-03-21,11,Weekend,Riverside,Riverside Park,Casual,31.4,4.63,7.27
+T0276,2026-03-21,13,Weekend,Downtown,City Hall,Member,13.7,1.36,3.64
+T0209,2026-03-21,17,Weekend,Riverside,Bridge South,Member,29.5,4.14,5.54
+T0238,2026-03-21,20,Weekend,Campus,University Gate,Member,20.2,1.83,4.42
+T0413,2026-03-21,20,Weekend,Downtown,Metro East,Casual,10.3,1.14,4.74
+T0151,2026-03-22,20,Weekend,Riverside,Riverside Park,Member,,,
+T0304,2026-03-22,20,Weekend,Downtown,City Hall,Casual,20.8,2.86,6.0
+T0204,2026-03-23,8,Weekday,Campus,Tech Park,Member,12.2,1.11,3.46
+T0075,2026-03-23,9,Weekday,Downtown,Metro East,Member,13.2,1.54,3.58
+T0320,2026-03-23,9,Weekday,Suburb,Lakeside,Casual,23.6,3.71,6.33
+T0229,2026-03-23,14,Weekday,Downtown,Metro East,Member,21.5,2.04,4.58
+T0040,2026-03-23,17,Weekday,Riverside,Bridge South,Member,25.1,3.29,5.01
+T0245,2026-03-24,8,Weekday,Riverside,Riverside Park,Member,18.1,2.4,4.17
+T0049,2026-03-24,16,Weekday,Downtown,Central Plaza,Member,3.0,0.35,2.36
+T0141,2026-03-24,17,Weekday,Riverside,Harbor Gate,Casual,23.5,2.4,6.32
+T0263,2026-03-24,17,Weekday,Campus,Library Square,Casual,27.6,3.96,6.81
+T0378,2026-03-24,17,Weekday,Downtown,City Hall,Member,6.4,1.02,2.77
+T0404,2026-03-25,6,Weekday,Downtown,Metro East,Casual,5.0,0.53,4.1
+T0168,2026-03-25,9,Weekday,Suburb,Lakeside,Member,29.9,2.84,5.59
+T0334,2026-03-25,16,Weekday,Campus,Tech Park,Member,3.6,0.52,2.43
+T0085,2026-03-25,17,Weekday,Downtown,Central Plaza,Member,16.7,1.75,4.0
+T0119,2026-03-25,18,Weekday,Suburb,Lakeside,Member,25.2,3.44,5.02
+T0233,2026-03-25,19,Weekday,Downtown,Metro East,Casual,11.7,1.24,4.9
+T0067,2026-03-26,9,Weekday,Suburb,Lakeside,Member,15.4,2.13,3.85
+T0251,2026-03-26,9,Weekday,Riverside,Harbor Gate,Member,18.0,2.11,4.16
+T0182,2026-03-26,13,Weekday,Campus,University Gate,Member,20.5,2.55,4.46
+T0269,2026-03-26,18,Weekday,Riverside,Bridge South,Casual,34.6,3.24,7.65
+T0318,2026-03-26,18,Weekday,Campus,Library Square,Member,20.3,2.36,4.44
+T0129,2026-03-27,8,Weekday,Downtown,Central Plaza,Casual,17.0,1.65,5.54
+T0188,2026-03-27,18,Weekday,Downtown,Central Plaza,Casual,19.3,2.92,5.82
+T0377,2026-03-27,18,Weekday,Downtown,City Hall,Member,12.9,1.27,3.55
+T0220,2026-03-28,7,Weekend,Downtown,City Hall,Member,24.7,3.79,4.96
+T0254,2026-03-28,9,Weekend,Riverside,Riverside Park,Member,25.1,3.71,5.01
+T0121,2026-03-28,10,Weekend,Downtown,Metro East,Casual,27.0,2.72,6.74
+T0339,2026-03-28,16,Weekend,Riverside,Bridge South,Member,30.5,2.88,5.66
+T0096,2026-03-28,17,Weekend,Riverside,Bridge South,Casual,27.6,3.57,6.81
+T0264,2026-03-28,18,Weekend,Campus,Library Square,Casual,,,
+T0094,2026-03-28,20,Weekend,Riverside,Riverside Park,Member,26.5,3.8,5.18
+T0301,2026-03-28,20,Weekend,Riverside,Harbor Gate,Member,36.0,4.42,6.32
+T0147,2026-03-29,7,Weekend,Campus,Tech Park,Casual,26.1,2.77,6.63
+T0407,2026-03-29,8,Weekend,Riverside,Harbor Gate,Casual,41.7,4.41,8.5
+T0097,2026-03-29,10,Weekend,Campus,Tech Park,Casual,32.4,4.27,7.39
+T0219,2026-03-29,12,Weekend,Riverside,Harbor Gate,Casual,34.4,3.1,7.63
+T0150,2026-03-30,5,Weekday,Downtown,Metro East,Member,15.5,1.4,3.86
+T0371,2026-03-30,9,Weekday,Campus,University Gate,Member,20.8,3.2,4.5
+T0327,2026-03-30,15,Weekday,Suburb,Greenfield,Member,36.8,5.47,6.42
+T0213,2026-03-30,16,Weekday,Downtown,Central Plaza,Member,11.5,1.23,3.38
+T0366,2026-03-30,17,Weekday,Riverside,Riverside Park,Member,15.6,1.92,3.87
+T0300,2026-03-30,20,Weekday,Suburb,Lakeside,Member,28.0,2.68,5.36
+T0389,2026-03-31,8,Weekday,Campus,Tech Park,Member,11.7,1.8,3.4
+T0218,2026-03-31,14,Weekday,Campus,University Gate,Member,24.0,2.18,4.88
+T0137,2026-03-31,17,Weekday,Downtown,City Hall,Casual,27.9,2.9,6.85
+T0201,2026-03-31,18,Weekday,Campus,Library Square,Member,15.6,1.88,3.87
+T0400,2026-03-31,18,Weekday,Downtown,Metro East,Casual,21.3,3.27,6.06
+T0225,2026-03-31,19,Weekday,Riverside,Harbor Gate,Member,26.2,3.98,5.14
+T0004,2026-03-31,23,Weekday,Riverside,Bridge South,Member,11.7,1.74,3.4
+T0257,2026-04-01,1,Weekday,Downtown,City Hall,Casual,27.4,3.01,6.79
+T0066,2026-04-01,13,Weekday,Downtown,City Hall,Member,3.0,0.41,2.36
+T0028,2026-04-01,16,Weekday,Downtown,Metro East,Member,16.9,1.93,4.03
+T0285,2026-04-01,21,Weekday,Downtown,Central Plaza,Member,6.4,0.6,2.77
+T0120,2026-04-02,8,Weekday,Riverside,Riverside Park,Member,21.5,3.08,4.58
+T0391,2026-04-02,8,Weekday,Downtown,Central Plaza,Member,9.2,1.36,3.1
+T0113,2026-04-02,13,Weekday,Downtown,Central Plaza,Casual,11.2,1.05,4.84
+T0274,2026-04-02,13,Weekday,Riverside,Riverside Park,Member,24.9,3.84,4.99
+T0290,2026-04-02,16,Weekday,Campus,Tech Park,Member,4.8,0.43,2.58
+T0031,2026-04-02,19,Weekday,Campus,University Gate,Casual,27.7,4.01,6.82
+T0065,2026-04-02,19,Weekday,Downtown,Central Plaza,Member,7.0,1.01,2.84
+T0089,2026-04-02,19,Weekday,Campus,Library Square,Member,32.4,3.44,5.89
+T0298,2026-04-02,20,Weekday,Downtown,Metro East,Member,6.2,0.77,2.74
+T0262,2026-04-03,8,Weekday,Downtown,Metro East,Casual,15.4,1.92,5.35
+T0365,2026-04-03,9,Weekday,Campus,Tech Park,Member,19.8,2.97,4.38
+T0132,2026-04-03,11,Weekday,Campus,Library Square,Casual,25.0,2.59,6.5
+T0098,2026-04-03,17,Weekday,Downtown,Central Plaza,Casual,36.6,3.58,7.89
+T0175,2026-04-03,18,Weekday,Campus,Library Square,Member,4.0,0.36,2.48
+T0026,2026-04-04,12,Weekend,Campus,University Gate,Casual,20.4,2.94,5.95
+T0442,2026-04-04,12,Weekend,Campus,Tech Park,Casual,29.3,3.97,7.02
+T0003,2026-04-04,18,Weekend,Riverside,Riverside Park,Member,25.2,2.84,5.02
+T0223,2026-04-05,12,Weekend,Downtown,Central Plaza,Member,19.4,1.85,4.33
+T0159,2026-04-05,13,Weekend,Downtown,Central Plaza,Casual,28.7,3.02,6.94
+T0383,2026-04-05,13,Weekend,Downtown,Metro East,Casual,16.9,2.16,5.53
+T0401,2026-04-05,17,Weekend,Riverside,Bridge South,Casual,34.2,3.72,7.6
+T0153,2026-04-05,18,Weekend,Downtown,Central Plaza,Casual,28.4,3.61,6.91
+T0012,2026-04-05,19,Weekend,Downtown,Central Plaza,Member,12.1,1.7,3.45
+T0057,2026-04-05,21,Weekend,Riverside,Bridge South,Member,33.2,4.48,5.98
+T0048,2026-04-06,6,Weekday,Downtown,City Hall,Member,15.0,2.01,3.8
+T0384,2026-04-06,12,Weekday,Campus,University Gate,Member,17.5,2.65,4.1
+T0036,2026-04-06,16,Weekday,Riverside,Bridge South,Casual,38.5,4.24,8.12
+T0171,2026-04-06,18,Weekday,Campus,Tech Park,Member,12.7,1.74,3.52
+T0303,2026-04-06,18,Weekday,Downtown,Central Plaza,Casual,22.0,3.3,6.14
+T0078,2026-04-07,9,Weekday,Campus,Library Square,Member,27.3,4.13,5.28
+T0354,2026-04-07,10,Weekday,Riverside,Harbor Gate,Casual,26.8,2.55,6.72
+T0368,2026-04-07,18,Weekday,Riverside,Bridge South,Casual,30.3,4.84,7.14
+T0107,2026-04-08,7,Weekday,Riverside,Bridge South,Member,33.2,4.96,5.98
+T0124,2026-04-08,9,Weekday,Riverside,Bridge South,Member,24.5,3.78,4.94
+T0275,2026-04-08,13,Weekday,Downtown,Central Plaza,Casual,34.1,3.85,7.59
+T0144,2026-04-08,14,Weekday,Suburb,Greenfield,Member,35.8,4.22,6.3
+T0426,2026-04-08,14,Weekday,Riverside,Harbor Gate,Casual,35.9,5.2,7.81
+T0256,2026-04-08,15,Weekday,Campus,Tech Park,Casual,17.8,2.07,5.64
+T0079,2026-04-08,17,Weekday,Campus,University Gate,Casual,30.5,4.6,7.16
+T0293,2026-04-09,6,Weekday,Campus,University Gate,Casual,28.7,4.56,6.94
+T0417,2026-04-09,14,Weekday,Campus,University Gate,Member,17.6,2.65,4.11
+T0200,2026-04-09,18,Weekday,Downtown,Metro East,Casual,15.8,1.82,5.4
+T0246,2026-04-09,18,Weekday,Downtown,Central Plaza,Member,3.0,0.41,2.36
+T0158,2026-04-10,9,Weekday,Campus,Tech Park,Member,11.5,1.8,3.38
+T0006,2026-04-10,10,Weekday,Suburb,Greenfield,Casual,46.0,7.35,9.02
+T0392,2026-04-10,10,Weekday,Campus,Tech Park,Member,11.4,1.78,3.37
+T0194,2026-04-10,11,Weekday,Downtown,Metro East,Member,21.1,2.97,4.53
+T0071,2026-04-10,13,Weekday,Suburb,Greenfield,Member,23.6,2.34,4.83
+T0315,2026-04-10,13,Weekday,Downtown,Central Plaza,Member,6.7,0.79,2.8
+T0445,2026-04-10,14,Weekday,Riverside,Harbor Gate,Member,37.0,4.33,6.44
+T0357,2026-04-10,17,Weekday,Campus,Library Square,Casual,24.6,3.85,6.45
+T0247,2026-04-11,13,Weekend,Campus,University Gate,Member,15.8,1.8,3.9
+T0157,2026-04-12,14,Weekend,Riverside,Harbor Gate,Member,29.2,4.48,5.5
+T0046,2026-04-12,19,Weekend,Downtown,Central Plaza,Member,16.5,2.33,3.98
+T0114,2026-04-12,19,Weekend,Riverside,Bridge South,Member,28.2,3.92,5.38
+T0310,2026-04-12,19,Weekend,Riverside,Harbor Gate,Member,31.1,3.74,5.73
+T0287,2026-04-12,21,Weekend,Downtown,Metro East,Casual,,,
+T0011,2026-04-13,11,Weekday,Campus,Library Square,Member,22.6,2.39,4.71
+T0447,2026-04-13,11,Weekday,Riverside,Bridge South,Member,22.1,2.47,4.65
+T0074,2026-04-13,17,Weekday,Riverside,Bridge South,Member,27.7,2.6,5.32
+T0314,2026-04-13,17,Weekday,Campus,Tech Park,Member,18.2,2.66,4.18
+T0336,2026-04-13,19,Weekday,Campus,Tech Park,Casual,24.8,3.85,6.48
+T0176,2026-04-14,6,Weekday,Downtown,Metro East,Member,25.9,2.36,5.11
+T0352,2026-04-14,9,Weekday,Suburb,Greenfield,Member,18.3,2.22,4.2
+T0386,2026-04-14,9,Weekday,Campus,University Gate,Member,23.6,3.26,4.83
+T0205,2026-04-14,17,Weekday,Campus,University Gate,Casual,17.4,2.1,5.59
+T0161,2026-04-15,13,Weekday,Campus,University Gate,Casual,24.6,2.32,6.45
+T0195,2026-04-15,14,Weekday,Downtown,City Hall,Casual,,,
+T0193,2026-04-16,12,Weekday,Suburb,Greenfield,Casual,35.8,5.0,7.8
+T0406,2026-04-16,12,Weekday,Suburb,Greenfield,Member,24.7,3.47,4.96
+T0369,2026-04-16,17,Weekday,Downtown,City Hall,Casual,23.9,2.2,6.37
+T0422,2026-04-16,17,Weekday,Downtown,Central Plaza,Member,17.5,2.73,4.1
+T0122,2026-04-17,8,Weekday,Riverside,Riverside Park,Member,23.3,3.09,4.8
+T0279,2026-04-17,8,Weekday,Campus,Library Square,Casual,34.4,4.49,7.63
+T0346,2026-04-17,9,Weekday,Suburb,Greenfield,Casual,31.7,3.97,7.3
+T0060,2026-04-17,12,Weekday,Riverside,Harbor Gate,Member,30.6,3.04,5.67
+T0091,2026-04-17,16,Weekday,Downtown,Metro East,Casual,23.4,3.29,6.31
+T0411,2026-04-17,18,Weekday,Downtown,City Hall,Member,8.7,1.08,3.04
+T0070,2026-04-17,19,Weekday,Downtown,City Hall,Member,17.9,1.91,4.15
+T0177,2026-04-17,22,Weekday,Campus,Library Square,Member,21.7,3.02,4.6
+T0038,2026-04-18,7,Weekend,Suburb,Lakeside,Member,30.7,2.97,5.68
+T0344,2026-04-18,7,Weekend,Riverside,Riverside Park,Member,33.1,4.64,5.97
+T0376,2026-04-18,9,Weekend,Downtown,Central Plaza,Casual,11.1,1.32,4.83
+T0115,2026-04-18,13,Weekend,Downtown,Metro East,Member,26.1,3.25,5.13
+T0316,2026-04-18,14,Weekend,Campus,University Gate,Member,17.4,1.77,4.09
+T0333,2026-04-18,14,Weekend,Riverside,Bridge South,Casual,30.3,4.52,7.14
+T0180,2026-04-18,15,Weekend,Downtown,Metro East,Casual,39.9,4.9,8.29
+T0242,2026-04-19,10,Weekend,Downtown,Central Plaza,Casual,20.0,2.72,5.9
+T0416,2026-04-19,12,Weekend,Riverside,Harbor Gate,Casual,33.2,3.84,7.48
+T0234,2026-04-19,16,Weekend,Downtown,Metro East,Member,15.5,1.71,3.86
+T0331,2026-04-19,17,Weekend,Downtown,Metro East,Casual,35.2,5.0,7.72
+T0434,2026-04-19,20,Weekend,Suburb,Greenfield,Casual,46.9,6.46,9.13
+T0260,2026-04-20,16,Weekday,Campus,Library Square,Member,20.6,2.63,4.47
+T0184,2026-04-21,7,Weekday,Suburb,Greenfield,Member,10.8,1.26,3.3
+T0136,2026-04-21,19,Weekday,Riverside,Harbor Gate,Member,22.2,2.54,4.66
+T0152,2026-04-21,19,Weekday,Riverside,Riverside Park,Member,21.4,2.62,4.57
+T0308,2026-04-21,19,Weekday,Suburb,Greenfield,Member,23.4,2.93,4.81
+T0328,2026-04-22,8,Weekday,Downtown,City Hall,Casual,23.1,2.28,6.27
+T0019,2026-04-22,9,Weekday,Downtown,City Hall,Casual,19.0,1.83,5.78
+T0343,2026-04-22,10,Weekday,Riverside,Harbor Gate,Member,31.5,2.9,5.78
+T0232,2026-04-22,17,Weekday,Campus,University Gate,Member,12.7,1.78,3.52
+T0363,2026-04-22,19,Weekday,Suburb,Greenfield,Casual,39.1,5.87,8.19
+T0018,2026-04-23,8,Weekday,Riverside,Riverside Park,Member,33.9,5.18,6.07
+T0100,2026-04-23,13,Weekday,Campus,Library Square,Member,20.0,3.01,4.4
+T0029,2026-04-23,15,Weekday,Suburb,Lakeside,Member,21.0,3.11,4.52
+T0199,2026-04-23,16,Weekday,Campus,Tech Park,Member,18.3,2.43,4.2
+T0338,2026-04-23,16,Weekday,Downtown,Central Plaza,Casual,3.0,0.44,3.86
+T0155,2026-04-23,18,Weekday,Riverside,Harbor Gate,Casual,30.8,4.11,7.2
+T0076,2026-04-24,14,Weekday,Riverside,Riverside Park,Member,27.3,3.24,5.28
+T0145,2026-04-25,10,Weekend,Suburb,Greenfield,Casual,40.2,4.82,8.32
+T0430,2026-04-25,10,Weekend,Campus,Library Square,Member,13.8,1.54,3.66
+T0297,2026-04-25,12,Weekend,Suburb,Lakeside,Member,39.0,5.6,6.68
+T0164,2026-04-25,14,Weekend,Riverside,Riverside Park,Member,17.1,1.55,4.05
+T0268,2026-04-25,17,Weekend,Campus,Tech Park,Member,21.8,2.85,4.62
+T0131,2026-04-25,18,Weekend,Suburb,Lakeside,Member,33.8,5.05,6.06
+T0373,2026-04-25,19,Weekend,Campus,Tech Park,Member,19.1,2.22,4.29
+T0441,2026-04-26,7,Weekend,Campus,Library Square,Casual,31.4,3.79,7.27
+T0170,2026-04-26,8,Weekend,Suburb,Lakeside,Member,21.6,2.69,4.59
+T0227,2026-04-26,8,Weekend,Riverside,Harbor Gate,Member,33.7,4.32,6.04
+T0198,2026-04-26,9,Weekend,Downtown,Central Plaza,Casual,12.7,1.76,5.02
+T0055,2026-04-26,11,Weekend,Downtown,Metro East,Member,8.0,1.14,2.96
+T0178,2026-04-26,12,Weekend,Downtown,City Hall,Member,21.5,3.23,4.58
+T0397,2026-04-26,16,Weekend,Suburb,Lakeside,Member,27.9,4.29,5.35
+T0072,2026-04-26,18,Weekend,Campus,Tech Park,Casual,32.5,3.54,7.4
+T0050,2026-04-26,21,Weekend,Campus,Tech Park,Member,10.8,1.61,3.3
+T0312,2026-04-27,7,Weekday,Downtown,Metro East,Member,8.2,1.21,2.98
+T0345,2026-04-27,7,Weekday,Suburb,Greenfield,Member,39.5,3.7,6.74
+T0160,2026-04-27,8,Weekday,Suburb,Lakeside,Member,37.5,5.28,6.5
+T0398,2026-04-27,18,Weekday,Riverside,Riverside Park,Member,20.2,2.11,4.42
+T0235,2026-04-28,8,Weekday,Downtown,City Hall,Member,13.9,1.87,3.67
+T0347,2026-04-28,11,Weekday,Downtown,Metro East,Casual,20.1,2.33,5.91
+T0189,2026-04-28,16,Weekday,Campus,Tech Park,Casual,32.3,3.93,7.38
+T0185,2026-04-28,20,Weekday,Campus,Tech Park,Casual,19.8,2.57,5.88
+T0017,2026-04-29,9,Weekday,Riverside,Riverside Park,Casual,27.2,3.34,6.76
+T0394,2026-04-29,11,Weekday,Riverside,Harbor Gate,Member,16.5,2.43,3.98
+T0206,2026-04-29,13,Weekday,Campus,Library Square,Member,22.1,3.28,4.65
+T0388,2026-04-30,7,Weekday,Riverside,Riverside Park,Member,16.7,1.52,4.0
+T0063,2026-04-30,16,Weekday,Campus,Library Square,Member,8.9,0.93,3.07
+T0380,2026-04-30,16,Weekday,Downtown,Central Plaza,Member,19.3,2.07,4.32
+T0009,2026-04-30,17,Weekday,Campus,Library Square,Member,19.7,3.1,4.36
+T0282,2026-05-01,9,Weekday,Campus,University Gate,Member,6.6,0.66,2.79
+T0364,2026-05-01,10,Weekday,Riverside,Riverside Park,Member,30.1,4.18,5.61
+T0226,2026-05-01,12,Weekday,Downtown,Metro East,Member,7.1,0.89,2.85
+T0332,2026-05-01,17,Weekday,Riverside,Harbor Gate,Casual,27.0,3.4,6.74
+T0022,2026-05-01,18,Weekday,Downtown,Metro East,Member,8.4,0.91,3.01
+T0208,2026-05-01,19,Weekday,Riverside,Harbor Gate,Member,17.2,1.72,4.06
+T0128,2026-05-02,7,Weekend,Riverside,Harbor Gate,Member,23.8,2.51,4.86
+T0142,2026-05-02,11,Weekend,Campus,Tech Park,Member,12.6,1.44,3.51
+T0156,2026-05-02,15,Weekend,Downtown,Central Plaza,Member,15.0,1.87,3.8
+T0286,2026-05-02,17,Weekend,Riverside,Bridge South,Casual,33.0,2.99,7.46
+T0081,2026-05-02,18,Weekend,Suburb,Greenfield,Casual,40.5,5.08,8.36
+T0032,2026-05-03,8,Weekend,Downtown,Metro East,Member,8.6,1.14,3.03
+T0030,2026-05-03,15,Weekend,Downtown,Metro East,Member,14.8,1.86,3.78
+T0077,2026-05-03,18,Weekend,Suburb,Lakeside,Member,28.9,4.12,5.47
+T0059,2026-05-03,20,Weekend,Campus,Library Square,Casual,16.1,2.06,5.43
+T0212,2026-05-03,21,Weekend,Riverside,Bridge South,Casual,28.1,3.93,6.87
+T0117,2026-05-04,9,Weekday,Campus,University Gate,Member,9.3,1.31,3.12
+T0358,2026-05-04,9,Weekday,Downtown,City Hall,Member,18.7,2.58,4.24
+T0431,2026-05-04,9,Weekday,Riverside,Bridge South,Casual,31.0,4.09,7.22
+T0435,2026-05-04,9,Weekday,Campus,Library Square,Member,6.8,0.74,2.82
+T0133,2026-05-04,14,Weekday,Campus,University Gate,Member,12.5,1.18,3.5
+T0106,2026-05-04,18,Weekday,Downtown,Metro East,Member,13.4,1.81,3.61
+T0280,2026-05-04,18,Weekday,Riverside,Riverside Park,Casual,27.7,2.78,6.82
+T0034,2026-05-05,9,Weekday,Suburb,Lakeside,Member,28.4,3.95,5.41
+T0062,2026-05-05,9,Weekday,Downtown,Metro East,Casual,13.4,1.37,5.11
+T0427,2026-05-05,11,Weekday,Campus,Tech Park,Casual,25.5,3.15,6.56
+T0432,2026-05-05,12,Weekday,Riverside,Riverside Park,Member,28.9,3.33,5.47
+T0125,2026-05-05,16,Weekday,Riverside,Riverside Park,Member,32.3,3.52,5.88
+T0340,2026-05-05,16,Weekday,Riverside,Riverside Park,Member,23.9,2.92,4.87
+T0390,2026-05-05,17,Weekday,Riverside,Harbor Gate,Casual,14.3,1.91,5.22
+T0149,2026-05-05,18,Weekday,Downtown,Metro East,Member,3.0,0.47,2.36
+T0135,2026-05-06,7,Weekday,Downtown,Metro East,Member,10.9,1.35,3.31
+T0095,2026-05-06,8,Weekday,Suburb,Lakeside,Member,30.6,3.23,5.67
+T0449,2026-05-06,8,Weekday,Downtown,City Hall,Member,5.7,0.52,2.68
+T0239,2026-05-06,9,Weekday,Suburb,Lakeside,Member,38.8,5.67,6.66
+T0309,2026-05-06,9,Weekday,Suburb,Greenfield,Casual,42.6,6.68,8.61
+T0166,2026-05-06,13,Weekday,Downtown,Central Plaza,Member,3.0,0.37,2.36
+T0266,2026-05-06,15,Weekday,Campus,University Gate,Casual,26.6,3.96,6.69
+T0090,2026-05-06,17,Weekday,Riverside,Bridge South,Member,28.3,4.03,5.4
+T0240,2026-05-06,19,Weekday,Campus,Tech Park,Casual,12.4,1.29,4.99
+T0302,2026-05-06,22,Weekday,Suburb,Lakeside,Member,21.5,3.16,4.58
+T0329,2026-05-07,6,Weekday,Campus,Library Square,Member,26.8,2.88,5.22
+T0419,2026-05-07,8,Weekday,Riverside,Bridge South,Member,,,
+T0103,2026-05-07,9,Weekday,Downtown,Metro East,Member,20.1,1.89,4.41
+T0093,2026-05-07,17,Weekday,Riverside,Bridge South,Casual,35.1,4.81,7.71
+T0360,2026-05-07,17,Weekday,Riverside,Bridge South,Casual,32.6,3.8,7.41
+T0183,2026-05-08,7,Weekday,Riverside,Bridge South,Member,28.3,4.03,5.4
+T0005,2026-05-08,13,Weekday,Riverside,Bridge South,Casual,35.2,5.21,7.72
+T0421,2026-05-08,14,Weekday,Suburb,Lakeside,Casual,37.3,4.04,7.98
+T0013,2026-05-08,17,Weekday,Riverside,Riverside Park,Member,20.6,2.69,4.47
+T0224,2026-05-08,18,Weekday,Downtown,Central Plaza,Casual,23.2,2.37,6.28
+T0027,2026-05-08,20,Weekday,Downtown,Central Plaza,Member,11.1,1.23,3.33
+T0362,2026-05-09,11,Weekend,Downtown,City Hall,Member,16.8,2.42,4.02
+T0252,2026-05-09,12,Weekend,Downtown,City Hall,Casual,8.7,0.88,4.54
+T0126,2026-05-09,13,Weekend,Suburb,Greenfield,Casual,40.9,3.71,8.41
+T0108,2026-05-09,15,Weekend,Downtown,Metro East,Casual,16.7,2.04,5.5
+T0277,2026-05-09,16,Weekend,Downtown,City Hall,Member,24.1,2.53,4.89
+T0295,2026-05-09,19,Weekend,Downtown,Metro East,Member,13.0,1.73,3.56
+T0187,2026-05-10,9,Weekend,Riverside,Bridge South,Casual,32.4,4.8,7.39
+T0069,2026-05-10,17,Weekend,Downtown,City Hall,Casual,27.6,2.76,6.81
+T0294,2026-05-10,18,Weekend,Riverside,Bridge South,Casual,33.0,3.08,7.46
+T0288,2026-05-11,7,Weekday,Downtown,Metro East,Member,17.8,1.75,4.14
+T0203,2026-05-11,10,Weekday,Riverside,Riverside Park,Member,27.9,3.61,5.35
+T0330,2026-05-11,10,Weekday,Riverside,Riverside Park,Casual,20.3,2.87,5.94
+T0311,2026-05-12,7,Weekday,Downtown,Metro East,Casual,31.2,4.56,7.24
+T0008,2026-05-12,8,Weekday,Downtown,City Hall,Casual,15.4,1.87,5.35
+T0112,2026-05-12,8,Weekday,Riverside,Riverside Park,Casual,40.0,5.45,8.3
+T0002,2026-05-12,9,Weekday,Downtown,Metro East,Member,3.4,0.39,2.41
+T0428,2026-05-12,11,Weekday,Suburb,Lakeside,Casual,39.1,4.63,8.19
+T0023,2026-05-12,18,Weekday,Riverside,Bridge South,Member,26.9,3.35,5.23
+T0080,2026-05-12,18,Weekday,Downtown,Central Plaza,Member,25.5,3.8,5.06
+T0138,2026-05-12,18,Weekday,Riverside,Harbor Gate,Member,39.2,6.05,6.7
+T0393,2026-05-12,18,Weekday,Campus,Library Square,Member,14.0,1.49,3.68
+T0024,2026-05-12,19,Weekday,Downtown,Metro East,Casual,26.4,3.81,6.67
+T0299,2026-05-12,21,Weekday,Downtown,City Hall,Member,6.8,0.69,2.82
+T0139,2026-05-13,9,Weekday,Suburb,Lakeside,Member,21.6,3.19,4.59
+T0207,2026-05-14,6,Weekday,Riverside,Bridge South,Member,21.9,2.78,4.63
+T0099,2026-05-14,9,Weekday,Downtown,City Hall,Casual,17.6,2.23,5.61
+T0350,2026-05-14,9,Weekday,Suburb,Greenfield,Member,28.9,3.85,5.47
+T0396,2026-05-14,9,Weekday,Downtown,City Hall,Member,,,
+T0248,2026-05-14,14,Weekday,Riverside,Riverside Park,Casual,34.5,4.82,7.64
+T0021,2026-05-14,19,Weekday,Downtown,City Hall,Member,16.4,2.13,3.97
+T0284,2026-05-14,20,Weekday,Campus,University Gate,Casual,25.2,3.28,6.52
+T0162,2026-05-15,8,Weekday,Riverside,Riverside Park,Member,22.5,2.05,4.7
+T0016,2026-05-15,13,Weekday,Suburb,Lakeside,Member,24.1,2.73,4.89
+T0319,2026-05-15,13,Weekday,Riverside,Bridge South,Member,28.7,3.6,5.44
+T0410,2026-05-15,18,Weekday,Suburb,Greenfield,Member,27.6,2.78,5.31
+T0110,2026-05-16,10,Weekend,Campus,Tech Park,Member,17.5,2.6,4.1
+T0412,2026-05-16,11,Weekend,Campus,Library Square,Member,19.9,2.52,4.39
+T0374,2026-05-16,15,Weekend,Suburb,Greenfield,Member,35.3,4.9,6.24
+T0167,2026-05-17,11,Weekend,Campus,Tech Park,Member,11.5,1.22,3.38
+T0415,2026-05-18,7,Weekday,Downtown,Central Plaza,Casual,20.7,2.73,5.98
+T0241,2026-05-18,9,Weekday,Riverside,Riverside Park,Member,25.5,2.75,5.06
+T0064,2026-05-18,14,Weekday,Downtown,City Hall,Casual,21.3,3.36,6.06
+T0429,2026-05-18,15,Weekday,Downtown,Central Plaza,Casual,20.2,1.99,5.92
+T0278,2026-05-18,16,Weekday,Riverside,Harbor Gate,Member,15.9,1.66,3.91
+T0174,2026-05-18,17,Weekday,Campus,Tech Park,Casual,18.4,2.45,5.71
+T0395,2026-05-18,19,Weekday,Campus,Tech Park,Member,12.2,1.31,3.46
+T0134,2026-05-19,6,Weekday,Downtown,Metro East,Member,15.0,1.39,3.8
+T0399,2026-05-19,8,Weekday,Campus,Library Square,Casual,24.6,2.36,6.45
+T0047,2026-05-19,9,Weekday,Suburb,Lakeside,Member,27.9,4.34,5.35
+T0317,2026-05-19,12,Weekday,Campus,University Gate,Member,21.5,3.3,4.58
+T0056,2026-05-19,17,Weekday,Downtown,Central Plaza,Casual,,,
+T0361,2026-05-19,17,Weekday,Riverside,Bridge South,Member,28.7,4.07,5.44
+T0054,2026-05-19,18,Weekday,Downtown,City Hall,Casual,20.4,2.3,5.95
+T0444,2026-05-20,7,Weekday,Suburb,Lakeside,Member,26.8,3.26,5.22
+T0041,2026-05-20,8,Weekday,Downtown,City Hall,Member,15.3,1.49,3.84
+T0356,2026-05-20,12,Weekday,Suburb,Greenfield,Member,14.7,1.53,3.76
+T0109,2026-05-20,20,Weekday,Campus,University Gate,Member,14.3,1.93,3.72
+T0379,2026-05-21,11,Weekday,Downtown,Central Plaza,Member,21.6,3.19,4.59
+T0228,2026-05-21,13,Weekday,Riverside,Riverside Park,Member,26.3,2.43,5.16
+T0270,2026-05-21,17,Weekday,Riverside,Harbor Gate,Member,19.4,2.68,4.33
+T0402,2026-05-21,17,Weekday,Downtown,Central Plaza,Casual,15.8,2.06,5.4
+T0423,2026-05-21,19,Weekday,Campus,University Gate,Casual,33.5,4.64,7.52
+T0291,2026-05-22,9,Weekday,Downtown,City Hall,Member,8.2,1.13,2.98
+T0446,2026-05-22,14,Weekday,Campus,University Gate,Casual,24.6,3.67,6.45
+T0326,2026-05-22,16,Weekday,Downtown,City Hall,Casual,17.8,2.8,5.64
+T0337,2026-05-23,9,Weekend,Suburb,Lakeside,Casual,35.3,5.64,7.74
+T0035,2026-05-23,14,Weekend,Downtown,Central Plaza,Member,7.2,0.72,2.86
+T0087,2026-05-23,18,Weekend,Campus,Library Square,Member,29.4,2.78,5.53
+T0073,2026-05-24,15,Weekend,Suburb,Lakeside,Member,25.2,2.58,5.02
+T0165,2026-05-24,16,Weekend,Downtown,City Hall,Member,5.7,0.54,2.68
+T0273,2026-05-24,19,Weekend,Suburb,Lakeside,Member,34.1,3.77,6.09
+T0163,2026-05-24,21,Weekend,Campus,University Gate,Casual,22.8,3.04,6.24
+T0214,2026-05-25,9,Weekday,Downtown,City Hall,Member,4.3,0.45,2.52
+T0321,2026-05-25,16,Weekday,Campus,University Gate,Casual,41.0,4.82,8.42
+T0211,2026-05-25,17,Weekday,Downtown,Central Plaza,Casual,16.0,1.62,5.42
+T0231,2026-05-25,18,Weekday,Downtown,City Hall,Member,16.6,2.01,3.99
+T0043,2026-05-25,19,Weekday,Riverside,Harbor Gate,Casual,36.6,3.82,7.89
+T0173,2026-05-26,8,Weekday,Downtown,City Hall,Member,3.0,0.4,2.36
+T0387,2026-05-26,9,Weekday,Downtown,Central Plaza,Member,9.2,1.45,3.1
+T0296,2026-05-26,16,Weekday,Downtown,City Hall,Casual,22.3,2.29,6.18
+T0324,2026-05-26,17,Weekday,Downtown,Central Plaza,Member,12.4,1.88,3.49
+T0420,2026-05-26,17,Weekday,Campus,Library Square,Casual,11.8,1.44,4.92
+T0215,2026-05-27,9,Weekday,Campus,Tech Park,Member,25.9,3.47,5.11
+T0450,2026-05-27,11,Weekday,Suburb,Lakeside,Member,30.6,3.51,5.67
+T0033,2026-05-27,16,Weekday,Riverside,Harbor Gate,Casual,35.0,3.43,7.7
+T0261,2026-05-27,17,Weekday,Riverside,Riverside Park,Member,28.4,3.3,5.41
+T0370,2026-05-27,18,Weekday,Campus,Tech Park,Casual,29.0,2.67,6.98
+T0372,2026-05-28,1,Weekday,Suburb,Greenfield,Casual,,,
+T0186,2026-05-28,9,Weekday,Downtown,City Hall,Member,5.5,0.83,2.66
+T0230,2026-05-28,9,Weekday,Downtown,Central Plaza,Member,10.2,1.35,3.22
+T0271,2026-05-28,18,Weekday,Downtown,Metro East,Member,13.2,1.59,3.58
+T0325,2026-05-28,18,Weekday,Downtown,Metro East,Member,4.0,0.56,2.48
+T0409,2026-05-29,6,Weekday,Downtown,Metro East,Member,18.3,1.88,4.2
+T0436,2026-05-29,9,Weekday,Campus,University Gate,Member,27.5,2.93,5.3
+T0249,2026-05-29,12,Weekday,Downtown,City Hall,Casual,26.1,3.58,6.63
+T0405,2026-05-29,12,Weekday,Downtown,City Hall,Member,10.3,1.41,3.24
+T0154,2026-05-29,17,Weekday,Campus,University Gate,Member,25.6,3.53,5.07
+T0192,2026-05-30,7,Weekend,Downtown,Metro East,Casual,13.0,1.28,5.06
+T0439,2026-05-30,7,Weekend,Downtown,Metro East,Casual,32.8,4.18,7.44
+T0272,2026-05-30,19,Weekend,Suburb,Greenfield,Casual,34.5,5.24,7.64
+T0010,2026-05-30,20,Weekend,Suburb,Lakeside,Casual,32.8,4.79,7.44
+T0015,2026-05-31,7,Weekend,Downtown,Central Plaza,Casual,16.1,1.81,5.43
+T0351,2026-05-31,9,Weekend,Suburb,Greenfield,Member,22.7,2.17,4.72
+T0259,2026-05-31,10,Weekend,Campus,University Gate,Member,15.6,1.77,3.87
+T0190,2026-05-31,11,Weekend,Campus,Library Square,Member,15.3,1.83,3.84
+T0052,2026-05-31,12,Weekend,Suburb,Greenfield,Member,33.8,4.11,6.06
+T0425,2026-05-31,15,Weekend,Downtown,City Hall,Member,21.3,2.53,4.56
+T0045,2026-05-31,19,Weekend,Riverside,Bridge South,Member,23.9,3.73,4.87
+T0348,2026-05-31,19,Weekend,Campus,Tech Park,Member,18.6,2.27,4.23
